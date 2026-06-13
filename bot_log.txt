@@ -1,0 +1,565 @@
+[2026-06-10 23:34:13] [INFO] Starting bot BrokenRanksBot.
+[2026-06-10 23:34:13] [INFO] State: IDLE
+[2026-06-10 23:34:13] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:13] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:15] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:15] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:15] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:16] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:16] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:18] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:18] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:20] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:20] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:20] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:20] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:20] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:22] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:22] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:24] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:24] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:24] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:24] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:24] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:27] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:27] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:29] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:29] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:29] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:29] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:29] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:31] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:31] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:33] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:33] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:33] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:34] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:34] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:36] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:36] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:38] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:38] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:38] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:38] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:38] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:40] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:40] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:42] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:42] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:42] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:42] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:42] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:44] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:44] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:46] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:46] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:46] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:47] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:47] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:49] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:49] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:51] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:51] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:51] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:52] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:52] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:53] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:53] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:34:55] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:55] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:34:55] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:34:56] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:34:56] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:34:58] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:34:58] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:00] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:00] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:00] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:00] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:00] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:02] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:02] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:04] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:04] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:04] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:04] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:04] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:06] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:06] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:08] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:08] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:08] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:09] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:09] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:11] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:11] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:13] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:13] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:13] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:14] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:14] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:15] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:15] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:17] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:17] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:17] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:17] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:17] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:19] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:19] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:21] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:21] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:21] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:22] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:22] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:24] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:24] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:26] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:26] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:26] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:26] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:26] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:28] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:28] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:30] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:30] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:30] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:31] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:31] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:33] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:33] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:34] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:34] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:34] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:35] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:35] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:37] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:37] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:39] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:39] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:39] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:39] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:39] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:41] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:41] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:44] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:44] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:44] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:44] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:44] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:46] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:46] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:48] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:48] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:48] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:49] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:49] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:50] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:50] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:52] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:52] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:52] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:53] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:53] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:55] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:55] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:35:57] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:57] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:35:57] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:35:57] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:35:57] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:35:59] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:35:59] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:01] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:01] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:01] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:02] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:02] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:04] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:04] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:06] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:06] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:06] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:06] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:06] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:08] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:08] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:11] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:11] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:11] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:11] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:11] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:13] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:13] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:15] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:15] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:15] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:15] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:15] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:17] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:17] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:19] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:19] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:19] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:19] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:19] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:21] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:21] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:23] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:23] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:23] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:24] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:24] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:26] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:26] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:28] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:28] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:28] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:28] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:28] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:31] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:31] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:33] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:33] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:33] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:33] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:33] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:35] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:35] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:37] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:37] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:37] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:38] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:38] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:40] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:40] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:42] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:42] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:42] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:42] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:42] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:44] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:44] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:45] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:45] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:45] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:46] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:46] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:48] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:48] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:50] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:50] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:50] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:51] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:51] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:53] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:53] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:55] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:55] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:55] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:56] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:56] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:36:57] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:57] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:36:59] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:36:59] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:36:59] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:36:59] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:36:59] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:01] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:01] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:03] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:03] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:03] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:04] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:04] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:06] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:06] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:07] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:07] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:07] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:08] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:08] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:10] [INFO] Starting bot BrokenRanksBot.
+[2026-06-10 23:37:10] [INFO] State: IDLE
+[2026-06-10 23:37:10] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:10] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:10] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:10] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:12] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:12] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:12] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:12] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:12] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:13] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:13] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:13] [INFO] Human-like pause: 1.46s
+[2026-06-10 23:37:14] [INFO] State: CHECK_GROTTO_CD
+[2026-06-10 23:37:14] [INFO] Checking grotto cooldowns.
+[2026-06-10 23:37:14] [INFO] Grotto 3 is ready, but first grotto will start.
+[2026-06-10 23:37:15] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:15] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:15] [INFO] State: ENTER_GROTTO_1
+[2026-06-10 23:37:15] [INFO] Entering grotto 1.
+[2026-06-10 23:37:15] [INFO] State: COMBAT
+[2026-06-10 23:37:15] [INFO] Running combat for grotto 1.
+[2026-06-10 23:37:16] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:16] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:16] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:17] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:17] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:19] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:19] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:20] [INFO] State: INTERACT_OBJECT
+[2026-06-10 23:37:20] [INFO] Searching for heart object in grotto 1.
+[2026-06-10 23:37:20] [INFO] State: LOOT
+[2026-06-10 23:37:20] [INFO] Looting and exiting grotto 1.
+[2026-06-10 23:37:20] [INFO] Human-like pause: 1.18s
+[2026-06-10 23:37:21] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:21] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:21] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:22] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:22] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:22] [INFO] State: EXIT_GROTTO
+[2026-06-10 23:37:22] [INFO] Exiting grotto 1 and returning to main sarcophagus.
+[2026-06-10 23:37:23] [INFO] Finished bot loop.
+[2026-06-10 23:37:23] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:23] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:25] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:25] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:25] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:25] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:25] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:27] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:27] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:29] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:29] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:29] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:29] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:29] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:31] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:31] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:33] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:33] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:33] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:34] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:34] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:36] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:36] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:37] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:37] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:37] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:38] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:38] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:40] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:40] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:42] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:42] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:42] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:42] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:42] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:44] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:44] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:46] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:46] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:46] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:46] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:46] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:48] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:48] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:50] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:50] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:50] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:51] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:51] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:52] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:52] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:54] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:54] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:54] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:55] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:55] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:37:57] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:57] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:37:59] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:37:59] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:37:59] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:37:59] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:37:59] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:01] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:01] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:03] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:03] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:03] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:03] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:03] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:05] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:05] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:07] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:07] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:07] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:07] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:07] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:09] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:09] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:12] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:12] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:12] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:12] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:12] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:14] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:14] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:16] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:16] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:16] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:16] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:16] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:18] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:18] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:20] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:20] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:20] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:20] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:20] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:22] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:22] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:24] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:24] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:24] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:25] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:25] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:27] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:27] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:29] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:29] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:29] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:29] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:29] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:32] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:32] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:34] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:34] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:34] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:34] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:34] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:36] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:36] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:38] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:38] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:38] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:38] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:38] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:41] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:41] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:42] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:42] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:42] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:43] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:43] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:45] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:45] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:46] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:46] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:46] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:47] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:47] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:49] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:49] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:51] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:51] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:51] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:51] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:51] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:53] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:53] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:55] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:55] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:55] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:38:56] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:38:56] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:38:57] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:57] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:38:59] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:38:59] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:38:59] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:00] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:00] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:01] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:01] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:03] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:03] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:03] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:04] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:04] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:06] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:06] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:08] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:08] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:08] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:08] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:08] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:10] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:10] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:12] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:12] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:12] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:12] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:12] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:14] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:14] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:17] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:17] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:17] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:17] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:17] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:19] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:19] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:21] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:21] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:21] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:21] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:21] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:23] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:23] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:25] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:25] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:25] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:25] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:25] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:27] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:27] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:29] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:29] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:29] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:29] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:29] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:31] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:31] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:33] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:33] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:33] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:33] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:33] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:35] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:35] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:37] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:37] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:37] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:37] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:37] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:39] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:39] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:42] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:42] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:42] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:42] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:42] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:44] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:44] [INFO] Moving to main sarcophagus.
+[2026-06-10 23:39:46] [INFO] State: INTERACT_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:46] [INFO] Interacting with main sarcophagus.
+[2026-06-10 23:39:46] [ERROR] Failed to interact with main sarcophagus.
+[2026-06-10 23:39:47] [INFO] State: ERROR_RECOVERY
+[2026-06-10 23:39:47] [WARNING] Recovering from error. Returning to main sarcophagus.
+[2026-06-10 23:39:49] [INFO] State: GO_TO_MAIN_SARCOPHAGUS
+[2026-06-10 23:39:49] [INFO] Moving to main sarcophagus.

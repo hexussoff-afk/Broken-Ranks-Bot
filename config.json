@@ -1,0 +1,78 @@
+{
+  "bot_name": "BrokenRanksBot",
+  "log_level": "INFO",
+  "templates_dir": "templates",
+  "assets_dir": "assets",
+  "entry_cost": 40000,
+  "grotto_costs": {
+    "grotto_1": 40000,
+    "grotto_2": 40000,
+    "grotto_3": 40000,
+    "grotto_4": 40000,
+    "grotto_5": 40000
+  },
+  "max_cycles": 1,
+  "loop_delay": 0.5,
+  "combat_timeout_seconds": 45,
+  "log_file": "bot_log.txt",
+  "screen": {
+    "width": 1280,
+    "height": 720
+  },
+  "grotto_3_second_click_coords": {
+    "x": 700,
+    "y": 400
+  },
+  "grotto_sequence": [
+    "grotto_1",
+    "grotto_2",
+    "grotto_3",
+    "grotto_4",
+    "grotto_5"
+  ],
+  "grotto_1": {
+    "entrance_template": "grot1_entrance.png",
+    "entrance_coords": {
+      "x": 200,
+      "y": 320
+    },
+    "object_templates": [
+      "grot1_heart.png"
+    ],
+    "object_coords": {
+      "x": 900,
+      "y": 400
+    }
+  },
+  "grotto_2": {
+    "entrance_template": "Грот с когтём/Общий вид грота.png",
+    "object_templates": [
+      "Грот с когтём/соркофаг 1 (пуст).png",
+      "Грот с когтём/соркофаг 2 (пуст).png",
+      "Грот с когтём/соркофаг 3 (пуст).png",
+      "Грот с когтём/соркофаг 4 (пуст).png",
+      "Грот с когтём/соркофаг 5 с когдтём.png"
+    ],
+    "success_template": "Грот с когтём/соркофаг 5 с когдтём.png",
+    "randomize_object_templates": true,
+    "require_success_template": true
+  },
+  "grotto_3": {
+    "entrance_template": "grot3/Общий вид грота.png",
+    "entry_clicks": [
+      "grotto_3_second_click_coords"
+    ],
+    "object_templates": [],
+    "object_coords": {}
+  },
+  "grotto_4": {
+    "entrance_template": "grot3/Общий вид грота.png",
+    "object_templates": [],
+    "object_coords": {}
+  },
+  "grotto_5": {
+    "entrance_template": "grot3/Общий вид грота.png",
+    "object_templates": [],
+    "object_coords": {}
+  }
+}
